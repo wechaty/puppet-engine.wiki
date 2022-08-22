@@ -13,6 +13,7 @@
 
 - 微信版本号：3.6.0.18
 - 仓库地址：[DaenWxHook](https://gitee.com/daenmax/pc-wechat-hook-http-api/tree/master/DaenWxHook)
+- 快捷下载：[本项目releases](https://github.com/leochen-g/puppet-engine/releases/tag/lastest)
 
 使用方式：下载dll文件和注入器 -> 按照说明把对应dll放入到对应位置 -> 启动注入器 -> 启动wechaty-puppet-engine
 
