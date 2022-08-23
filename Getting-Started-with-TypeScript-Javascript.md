@@ -4,7 +4,7 @@ There are some ways to get started with Engine.
 
 # Quick Start with Demo
 ### 0. download dll
-You need download dll to run this demo. [How to Apply Token](https://github.com/leochen-g/puppet-engine/wiki/How-to-Download-Dll)
+You need download dll to run this demo. [How to Download Dll](https://github.com/leochen-g/puppet-engine/wiki/How-to-Download-Dll)
 
 ### 1. Prepare Node Environment
 [Install Node](https://nodejs.org/), 16 LTS version is recommended.
